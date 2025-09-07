@@ -12,7 +12,11 @@ dependencies:
   flutter:
     sdk: flutter
   maplibre_gl_platform_interface: ^0.22.0
-  maplibre_gl_web: ^0.22.0
+  maplibre_gl_web:
+    git:
+      url: https://github.com/svghadi/flutter-maplibre-gl.git
+      path: maplibre_gl_web     # 👈 use the actual package dir
+      ref: 8854bd23b0792c6ea8651f0f12bdd43be24e29e5
 
 dev_dependencies:
   very_good_analysis: ^5.0.0
